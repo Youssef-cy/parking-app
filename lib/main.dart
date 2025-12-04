@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:gggg/screens/login_screen.dart';
+import 'package:gggg/screens/Home.dart';
 import 'package:gggg/screens/splash_screen.dart';
 
 void main() {

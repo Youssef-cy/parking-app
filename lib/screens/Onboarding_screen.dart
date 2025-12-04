@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:gggg/screens/login_screen.dart';
+import 'package:gggg/screens/Home.dart';
 
 class OnboardingScreen extends StatefulWidget {
   const OnboardingScreen({super.key});
@@ -30,7 +30,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     } else {
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (_) => Login()),
+        MaterialPageRoute(builder: (_) => Home()),
       );
     }
   }
@@ -92,7 +92,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                           setState(() {
                             Navigator.push(
                               context,
-                              MaterialPageRoute(builder: (context) => Login()),
+                              MaterialPageRoute(builder: (context) => Home()),
                             );
                           });
                         },
@@ -181,7 +181,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                           setState(() {
                             Navigator.push(
                               context,
-                              MaterialPageRoute(builder: (context) => Login()),
+                              MaterialPageRoute(builder: (context) => Home()),
                             );
                           });
                         },

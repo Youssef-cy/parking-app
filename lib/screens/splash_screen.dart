@@ -1,14 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:gggg/screens/Onboarding_screen.dart';
-import 'package:gggg/screens/login_screen.dart';
 
-void main() {
-  runApp(MaterialApp(
-    debugShowCheckedModeBanner: false,
-    home: SplashScreen(),
-  ));
-}
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
